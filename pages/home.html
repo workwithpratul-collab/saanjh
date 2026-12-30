@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%" class="wait">
+  <head>
+<!-- part head -->
+    <title>{{site.title}}</title>
+    <meta name="description" content="{{site.desc}}" />
+    <meta property="og:title" content="{{site.title}}" />
+    <meta property="og:description" content="{{site.desc}}" />
+    <meta property="og:image" content="https://workwithpratul-collab.github.io/saanjh/share.jpg" />
+    <noscript><meta http-equiv="refresh" content="0; url=%home%plain/" /></noscript>
+    <script type="module" src="%up%src/evening.js"></script>
+  </head>
+  <body class="eve" data-step="card">
+    <canvas id="lawn" aria-hidden="true"></canvas>
+    <div class="shade" aria-hidden="true"></div>
+    <header class="top">
+      <a class="skip" href="%home%plain/">{{skip}}</a>
+      <a class="name" href="%home%"><b>Saanjh</b> <span lang="hi">साँझ</span></a>
+      <button type="button" class="ico" data-sound aria-pressed="false" aria-label="{{sound.on}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500Z"/><path class="wv" d="M15 9.200a4 4 0 0 1 0 5.600M17.600 6.800a7.500 7.500 0 0 1 0 10.400"/><path class="mu" d="m15.500 9.500 5 5m0-5-5 5"/></svg></button>
+      <a class="lang" href="%other%" hreflang="%otherlang%" lang="%otherlang%" aria-label="{{lang.label}}" data-lang>{{lang.other}}</a>
+      <button type="button" class="menu" data-more aria-haspopup="dialog">{{menu}}</button>
+    </header>
+
+    <main>
+      <h1 class="sr">{{site.title}}</h1>
+      <div class="words">
+        <p class="hour" data-hour></p>
+        <h2 data-h></h2>
+        <p class="fact" data-t></p>
+        <p class="sit" data-sit></p>
+        <button type="button" class="link back" data-back>{{w.back}}</button>
+      </div>
+      <p class="sr" role="status" data-say></p>
+
+      <button type="button" class="board" data-board aria-label="{{o.names}}"><b></b><span></span></button>
+
+      <div class="lamps">
+        <button type="button" data-lamp="strings"><i></i><span>{{d.strings}}</span></button>
+        <button type="button" data-lamp="house"><i></i><span>{{d.house}}</span></button>
+        <button type="button" data-lamp="diya"><i></i><span>{{d.diya}}</span></button>
+      </div>
+      <button type="button" class="all" data-all>{{d.all}}</button>
+
+      <div class="hand">
+        <div class="toran" role="group" aria-label="{{z.fun}}">
+          <svg class="wire" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2Q50 30 100 12Q150 34 200 12Q250 34 300 12Q350 30 400 2"/></svg>
+<!-- list sets -->
+        </div>
+        <div class="sizes" role="group" aria-label="{{g.h}}">
+          <span>{{g.h}}</span>
+<!-- list sizes -->
+        </div>
+        <div class="tray" data-tray hidden>
+<!-- list ifs -->
+        </div>
+        <div class="row">
+          <button type="button" class="ifs" data-ifs aria-expanded="false">{{w.h}}…</button>
+          <button type="button" class="tab" data-card aria-haspopup="dialog"><strong>{{o.tab}} <em data-count></em></strong><span class="lines" data-lines></span></button>
+        </div>
+      </div>
+    </main>
+    <footer class="foot"><a href="%home%plain/">{{n.plain}}</a> <span>{{concept.s}}<i>{{stop}} {{made}} <a href="https://pratul.dev">pratul.dev</a></i></span></footer>
+
+    <div class="gate">
+      <div class="flap l" aria-hidden="true"></div>
+      <div class="flap r" aria-hidden="true"></div>
+      <div class="cover">
+        <p class="from" data-from hidden></p>
+        <p class="to">{{c.line}}</p>
+        <p class="nm"><b>Saanjh</b> <span lang="hi">साँझ</span></p>
+        <button type="button" class="seal" data-open><span>{{c.open}}</span></button>
+        <p class="pl">{{c.place}}</p>
+        <p class="cc">{{concept}} <a href="%home%plain/">{{n.plain}}</a></p>
+      </div>
+    </div>
+
+    <dialog class="sheet" id="card" aria-labelledby="card-h">
+      <form method="dialog"><button class="shut" aria-label="{{close}}">×</button></form>
+      <div data-face>
+        <h2 id="card-h">{{o.h}}</h2>
+        <div class="pair">
+          <p><label for="n1">{{o.n1}}</label><input id="n1" data-name maxlength="24" autocomplete="off" /></p>
+          <i>{{o.and}}</i>
+          <p><label for="n2">{{o.n2}}</label><input id="n2" data-name maxlength="24" autocomplete="off" /></p>
+        </div>
+        <ul class="list" data-list></ul>
+        <p class="fld"><label for="cd">{{o.date}}</label><input id="cd" type="date" data-date /></p>
+        <p class="fld"><label for="cr">{{o.rooms}}: <b data-roomsn></b></label><input id="cr" type="range" min="0" step="1" data-rooms /></p>
+        <p class="about" data-about role="status"></p>
+        <p class="act"><button type="button" class="line" data-share>{{o.share}}</button><button type="button" class="gold" data-ask>{{o.ask}}</button></p>
+        <p class="small" data-shared role="status"></p>
+      </div>
+      <form data-last novalidate hidden>
+        <h2 tabindex="-1">{{o.last}}</h2>
+        <p class="fld"><label for="cw">{{o.who}}</label><input id="cw" data-who autocomplete="name" maxlength="60" /></p>
+        <p class="fld"><label for="cp">{{o.phone}}</label><input id="cp" data-phone type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="16" /></p>
+        <p class="err" role="alert"></p>
+        <p class="act"><button type="button" class="line" data-tocard>{{o.tab}}</button><button class="gold">{{o.send}}</button></p>
+        <p class="or"><button type="button" class="link" data-way="call">{{r.call}}</button> <button type="button" class="link" data-way="wa">{{r.wa}}</button> <span>{{r.hours}}</span></p>
+        <p class="small" data-demo role="status"></p>
+      </form>
+      <div data-done hidden>
+        <h2 tabindex="-1">{{s.h}}</h2>
+        <p class="ref"><small>{{s.ref}}</small> <b data-ref></b></p>
+        <p data-when></p>
+        <p class="small">{{s.demo}}</p>
+        <p class="act"><a class="line" href="%home%ledger/">{{s.ledger}}</a><a class="gold" data-save>{{s.save}}</a></p>
+      </div>
+    </dialog>
+
+<!-- part more -->
+  </body>
+</html>

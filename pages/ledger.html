@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{l.title}}</title>
+    <meta name="description" content="{{l.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="pg %page%">
+<!-- part top -->
+    <main id="main">
+      <div class="book">
+        <div class="lead"><h1>{{l.h}}</h1><p>{{l.intro}}</p></div>
+        <p class="tally" data-tally role="status"></p>
+        <div class="which" role="group" aria-label="{{l.filter}}">
+<!-- list filters -->
+        </div>
+        <div class="cols" aria-hidden="true"><span>{{l.date}}</span><span>{{l.who}}</span><span>{{l.what}}</span><span>{{l.next}}</span></div>
+        <ul class="lines" data-ledger></ul>
+        <p class="rub"><button type="button" class="link" data-reset>{{l.reset}}</button> <button type="button" class="link" data-clear>{{l.clear}}</button></p>
+      </div>
+    </main>
+<!-- part end -->
+  </body>
+</html>

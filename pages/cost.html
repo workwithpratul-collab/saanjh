@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{u.title}}</title>
+    <meta name="description" content="{{u.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="pg %page%">
+<!-- part top -->
+    <main id="main">
+      <div class="lead"><h1>{{u.h}}</h1><p>{{u.intro}}</p></div>
+      <form class="guide" data-cost>
+        <p class="now"><span>{{u.total}}</span> <output data-low></output> <span>{{u.to}}</span> <output data-high></output></p>
+        <div class="pick">
+<!-- list costs -->
+          <p class="sl"><label for="ur">{{u.rooms}}: <b data-urn></b></label><input id="ur" name="rooms" type="range" min="0" max="48" value="0" /></p>
+          <p class="sl"><label for="un">{{u.nights}}: <b data-unn></b></label><input id="un" name="nights" type="range" min="1" max="5" value="2" /></p>
+          <p class="ck"><label><input type="checkbox" name="nonveg" /> <span>{{u.nonveg}}</span></label></p>
+        </div>
+        <div class="bill">
+          <ul data-rows></ul>
+          <p class="small">{{u.note}}</p>
+          <p><a class="put" data-put href="%home%">{{u.use}}</a></p>
+        </div>
+      </form>
+    </main>
+<!-- part end -->
+  </body>
+</html>

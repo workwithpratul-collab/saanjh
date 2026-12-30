@@ -1,0 +1,51 @@
+@font-face { font-family: Tiro; src: url("../fonts/tiro-latin.woff2") format("woff2"); font-display: swap; unicode-range: U+0000-08FF, U+2000-20B8; }
+@font-face { font-family: Tiro; src: url("../fonts/tiro-latin-i.woff2") format("woff2"); font-style: italic; font-display: swap; unicode-range: U+0000-08FF, U+2000-20B8; }
+@font-face { font-family: Tiro; src: url("../fonts/rupee.woff2") format("woff2"); font-display: swap; unicode-range: U+20B9; }
+@font-face { font-family: Tiro; src: url("../fonts/tiro-hi.woff2") format("woff2"); font-display: swap; unicode-range: U+0900-097F, U+200C-200D; }
+@font-face { font-family: Rozha; src: url("../fonts/rozha-latin.woff2") format("woff2"); font-display: swap; unicode-range: U+0000-08FF, U+2000-20B8; }
+@font-face { font-family: Rozha; src: url("../fonts/rozha-hi.woff2") format("woff2"); font-display: swap; unicode-range: U+0900-097F, U+200C-200D; }
+@font-face { font-family: Two; src: url("../fonts/two.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: RozhaTwo; src: url("../fonts/rozha-two.woff2") format("woff2"); font-display: swap; }
+:root {
+  --night: #0d1526; --ink: #2a1016; --rani: #8a0f33; --deep: #5d0a22; --gold: #e6b04e; --flame: #ffc56b; --lamp: #fff1d8; --paper: #fbf6ee; --leaf: #1f5a44; --soft: #6d4a4f;
+  --big: Rozha, "Nirmala UI", serif; --ease: cubic-bezier(0.22, 0.8, 0.3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font: 400 106.25%/1.5 Tiro, "Nirmala UI", Georgia, serif; color: var(--ink); -webkit-text-size-adjust: 100%; }
+html[lang="hi"] { line-height: 1.62; }
+body { margin: 0; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+h1, h2, h3 { font-weight: 400; }
+ul, ol { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; text-align: inherit; }
+em { font-style: normal; }
+a { color: var(--rani); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--flame); outline-offset: 3px; box-shadow: 0 0 0 2px var(--night); }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; left: 1rem; top: -5rem; z-index: 60; background: var(--night); color: #fff; padding: 0.7rem 1rem; }
+.skip:focus { top: 1rem; }
+:lang(hi):is(.name span, .nm span, .lang) { font-family: Two, Tiro, serif; }
+.small { font-size: 0.92rem; color: var(--soft); line-height: 1.45; }
+.link { text-decoration: underline; text-underline-offset: 0.22em; text-decoration-thickness: 1px; min-height: 2.75rem; color: var(--rani); }
+.gold, .line { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.4rem 1.4rem 0.3rem; text-decoration: none; transition: background 0.25s, color 0.25s; }
+.gold { background: var(--rani); color: #fff; } .gold:hover { background: var(--deep); }
+.line { box-shadow: inset 0 0 0 1px var(--rani); color: var(--rani); } .line:hover { background: #8a0f3312; }
+
+/* a printed card */
+dialog { color: inherit; border: 0; padding: 0; max-width: none; max-height: none; }
+.sheet { color: var(--ink); width: min(29rem, calc(100vw - 1.4rem)); max-height: calc(100dvh - 1.4rem); overflow: auto; overscroll-behavior: contain; padding: 2.1rem 1.7rem 1.6rem; background: linear-gradient(var(--paper), var(--paper)) padding-box; box-shadow: inset 0 0 0 0.5rem var(--paper), inset 0 0 0 calc(0.5rem + 1px) #c08a2c, inset 0 0 0 calc(0.5rem + 4px) var(--paper), inset 0 0 0 calc(0.5rem + 5px) #c08a2c80, 0 30px 80px -10px #000b; }
+.sheet::backdrop { background: #070b16b0; }
+.sheet[open] { animation: rise 0.45s var(--ease); } .sheet[open]::backdrop { animation: dim 0.35s; }
+@keyframes rise { from { transform: translateY(3.5rem) rotate(-1.2deg); opacity: 0; } } @keyframes dim { from { opacity: 0; } }
+.sheet h2 { font: 400 1.9rem/1.15 var(--big); color: var(--rani); text-align: center; margin: 0 2rem 0.9rem; } html[lang="hi"] .sheet h2 { line-height: 1.4; } .sheet h2:focus { outline: 0; box-shadow: none; } .sheet h3 { font: 400 1.25rem/1.3 var(--big); margin: 1.1rem 0 0.1rem; color: var(--rani); }
+.shut { position: absolute; right: 0.75rem; top: 0.75rem; width: 2.9rem; height: 2.9rem; font-size: 1.7rem; line-height: 1; text-align: center; z-index: 2; color: var(--rani); }
+.fld { margin: 0.75rem 0; } .fld label, .pair label { display: block; font-size: 0.95rem; color: var(--soft); }
+.sheet input:not([type="range"]), .fld select { width: 100%; min-height: 2.8rem; padding: 0.3rem 0.1rem 0.1rem; background: none; border: 0; border-bottom: 1px solid #b98a4a; border-radius: 0; font-size: 1.2rem; }
+input[type="range"] { width: 100%; height: 2.75rem; accent-color: var(--rani); margin: 0; }
+[aria-invalid="true"] { border-color: #c3141b !important; box-shadow: 0 1px 0 #c3141b; }
+.err { color: #b0131a; min-height: 1.5rem; }
+.act { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; } .act > * { flex: 1 1 auto; text-align: center; }
+.or { display: flex; flex-wrap: wrap; gap: 0 1.2rem; align-items: center; margin-top: 0.6rem; } .or span { color: var(--soft); font-size: 0.95rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

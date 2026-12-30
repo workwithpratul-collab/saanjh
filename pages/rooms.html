@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{m.title}}</title>
+    <meta name="description" content="{{m.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="pg %page%">
+<!-- part top -->
+    <main id="main">
+      <div class="lead"><h1>{{m.h}}</h1><p>{{m.intro}}</p></div>
+      <div class="sleep">
+        <div class="house" aria-hidden="true">
+<!-- list windows -->
+        </div>
+        <div class="many">
+          <label for="stay">{{m.stay}}: <b data-stayn></b></label>
+          <input id="stay" type="range" min="2" max="140" step="1" value="46" data-stay />
+          <p class="need" data-need role="status"></p>
+          <p><a class="put" data-put href="%home%">{{u.use}}</a></p>
+        </div>
+      </div>
+      <ul class="kinds">
+<!-- list rooms -->
+      </ul>
+    </main>
+<!-- part end -->
+  </body>
+</html>

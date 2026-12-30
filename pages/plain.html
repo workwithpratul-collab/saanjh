@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{z.title}}</title>
+    <meta name="description" content="{{z.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="pg %page%">
+<!-- part top -->
+    <main id="main">
+      <h1>{{z.h}}</h1><p>{{z.intro}}</p><p><b>{{concept}}</b></p>
+      <h2>{{z.fun}}</h2>
+<!-- list zfun -->
+      <h2>{{z.if}}</h2>
+<!-- list zif -->
+      <h2>{{n.places}}</h2><p>{{p.intro}}</p>
+<!-- list zplaces -->
+      <h2>{{q.h}}</h2><dl>
+<!-- list asks -->
+      </dl>
+      <h2>{{n.rooms}}</h2><p>{{m.intro}}</p><ul class="kinds">
+<!-- list rooms -->
+      </ul>
+      <h2>{{n.food}}</h2><p>{{k.intro}}</p>
+<!-- list zfood -->
+      <p>{{k.taste}}: {{k.taste.t}}</p>
+      <h2>{{n.cost}}</h2>
+<!-- list zcost -->
+      <p><a href="%home%cost/">{{u.h}}</a></p>
+      <h2>{{z.reach}}</h2><p>{{r.where}}{{stop}} {{r.hours}}{{stop}} <a href="https://www.openstreetmap.org/#map=12/21.1610/81.7870">{{r.map}}</a></p>
+      <p><button type="button" class="link" data-way="call">{{r.call}}</button> <button type="button" class="link" data-way="wa">{{r.wa}}</button></p><p class="small" data-demo role="status"></p>
+    </main>
+<!-- part end -->
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{p.title}}</title>
+    <meta name="description" content="{{p.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="pg %page%">
+<!-- part top -->
+    <main id="main">
+      <div class="lead"><h1>{{p.h}}</h1><p>{{p.intro}}</p></div>
+      <div class="ground">
+        <figure class="plan" aria-label="{{p.plan}}">
+          <svg viewBox="0 0 600 680" aria-hidden="true">
+            <g class="pt"><path d="M300 664V500"/><path d="M285 100V70h30v30"/></g>
+            <g class="pb"><path d="M60 26h480v64h-90v70h-34V90H184v70h-34V90H60Z"/><rect x="452" y="214" width="112" height="226"/><rect x="452" y="452" width="112" height="44"/><path d="M36 520h150v120H36zM52 530v45m18-45v45m18-45v45m18-45v45m18-45v45m18-45v45m18-45v45m18-45v45M52 586v45m18-45v45m18-45v45m18-45v45m18-45v45m18-45v45m18-45v45m18-45v45"/><path d="M282 664v-20m36 20v-20"/></g>
+            <g class="tr"><circle cx="166" cy="190" r="12"/><circle cx="164" cy="232" r="13"/><circle cx="164" cy="282" r="12"/><circle cx="165" cy="330" r="13"/><circle cx="164" cy="378" r="12"/><circle cx="165" cy="424" r="13"/><circle cx="434" cy="190" r="12"/><circle cx="222" cy="560" r="15"/><circle cx="232" cy="610" r="17"/><circle cx="382" cy="560" r="16"/><circle cx="420" cy="600" r="18"/><circle cx="470" cy="560" r="15"/><circle cx="520" cy="600" r="17"/><circle cx="568" cy="560" r="14"/></g>
+          </svg>
+<!-- list spots -->
+          <span class="lbl rm">{{p.roomsb}}</span><span class="lbl kt">{{p.kitchen}}</span><span class="lbl pk">{{p.park}}</span><span class="lbl gt">{{p.gate}}</span>
+        </figure>
+        <div class="told"><p class="tap">{{p.tap}}</p>
+<!-- list places -->
+        </div>
+      </div>
+      <section class="sign"><h2>{{q.h}}</h2><dl>
+<!-- list asks -->
+      </dl></section>
+    </main>
+<!-- part end -->
+  </body>
+</html>
