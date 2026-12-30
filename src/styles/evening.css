@@ -67,6 +67,8 @@ html:has(.eve) { height: 100%; background: var(--night); }
   .shade { background: linear-gradient(100deg, #070c18a6, #070c1800 40%), linear-gradient(#070c1880, #070c1800 18%, #070c1800 70%, #070c1870); } [data-step="dusk"] ~ .shade, [data-step="dusk"] .shade { background: linear-gradient(#070c18a8, #070c1800 36%, #070c1800 70%, #070c1880); }
   .trouble .shade { background: linear-gradient(100deg, #070c18e0, #070c18a0 30%, #070c1800 52%), linear-gradient(#070c1880, #070c1800 18%, #070c1800 66%, #070c188c); }
   .toran { width: 34rem; } .hand { bottom: 2.4rem; padding: 0; } .row { width: auto; }
+}
+@media (min-aspect-ratio: 85/100) and (min-width: 75rem) {
   .tab { position: fixed; right: 2.2rem; bottom: 3.2rem; width: 15.5rem; padding: 1.1rem 1.3rem 0.9rem; transform: rotate(-3deg); transform-origin: 80% 120%; text-align: center; box-shadow: inset 0 0 0 0.35rem var(--paper), inset 0 0 0 calc(0.35rem + 1px) #c08a2c, 0 18px 40px -8px #000a; } .tab:hover { transform: rotate(-1deg) translateY(-0.5rem); }
   .tab strong { font-size: 1.35rem; } .tab em { display: none; } .lines { display: grid; margin-top: 0.3rem; line-height: 1.45; font-size: 1rem; } .lines b { font: italic 400 1.15rem/1.35 Tiro, serif; } .lines .dim { color: var(--soft); }
 }

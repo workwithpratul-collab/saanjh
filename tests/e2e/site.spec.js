@@ -161,7 +161,7 @@ test("without 3D the evening is a set of photographs", async ({ page }) => {
 
 test("nothing is cut off, overlapping or wider than the screen", async ({ page }) => {
   await evening(page);
-  const sizes = isPhone(page) ? [[320, 568], [360, 640], [390, 844], [430, 932], [844, 390]] : [[1024, 768], [1280, 720], [1920, 1080]];
+  const sizes = isPhone(page) ? [[320, 568], [360, 640], [390, 844], [430, 932], [844, 390]] : [[1024, 768], [1180, 820], [1280, 720], [1920, 1080]];
   for (const lang of ["", "hi/"]) {
     if (lang) {
       await page.goto("/hi/");
@@ -182,6 +182,11 @@ test("nothing is cut off, overlapping or wider than the screen", async ({ page }
           }
           const [w, h] = [box(".words"), box(".hand")];
           if (w && h && w.bottom > h.top && w.right > h.left && h.right > w.left) out.push(`words over controls by ${Math.round(w.bottom - h.top)}`);
+          const tab = box(".tab");
+          for (const e of document.querySelectorAll(".toran button, .sizes button, .ifs")) {
+            const r = e.getBoundingClientRect();
+            if (tab && r.right > tab.left + 1 && r.left < tab.right - 1 && r.bottom > tab.top + 1 && r.top < tab.bottom - 1) out.push(`the card covers ${e.textContent}`);
+          }
           return out;
         });
         expect(bad, `${lang} ${s} ${width}x${height}`).toEqual([]);
